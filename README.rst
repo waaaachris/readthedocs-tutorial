@@ -10,4 +10,4 @@ https://docs.readthedocs.io/en/stable/tutorial/
 
 Check out the live link here:
 
-(Personal Project Documentation)[https://first-readthedocs-tutorial.readthedocs.io/en/latest/]
+[Personal Project Documentation](https://first-readthedocs-tutorial.readthedocs.io/en/latest/)
